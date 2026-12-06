@@ -2,7 +2,7 @@
 
 A minimal app: type a question or upload a photo of one, get an answer from
 Nemotron 3 Ultra (text) or Nemotron 3 Nano Omni (images), via OpenRouter.
-It can also generate and edit images via Hugging Face's Inference Providers,
+It can also generate or edit images via Hugging Face's Inference Providers,
 and build interactive HTML simulations from a text description.
 
 ## Setup
